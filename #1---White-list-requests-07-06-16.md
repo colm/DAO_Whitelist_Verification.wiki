@@ -4,11 +4,11 @@ The [official channel](https://forum.daohub.org/c/theDAO/verification) received 
 ## [slock.it](slock.it)
 Contract: 0xf8c35f1cf2dc4dbeaeeb2ecb298a80b506a5781d 
 
-The contract has been verified please see [script](https://github.com/colm/WhiteListVerifcation/releases/tag/1.DAOsecurity) to verify with node-js or instructions to verify with (mist)[https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536?u=colm1]. 
+The contract has been verified please see [script](https://github.com/colm/WhiteListVerifcation/releases/tag/1.DAOsecurity) to verify with node-js or instructions to verify with [mist](https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536?u=colm1). 
 
 Multi Sig: 0xa86adee19aab415cb31363f2390ab6e5e8acd682
 
-Video [identifications](https://www.youtube.com/watch?v=kYjxMAFEXaE) plus [expansion]() due to small error. [summary](https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536/24?u=colm1) of this has been prepared. 
+Video [identifications](https://www.youtube.com/watch?v=kYjxMAFEXaE) plus [expansion](https://drive.google.com/file/d/1f_A10EEDRiUTtqKYwqCuMlktTtGs9UhPIA/view?usp=sharing) due to small error. [summary](https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536/24?u=colm1) of this has been prepared. 
 
 ## [Trust](https://forum.daohub.org/t/trust-official-proposal/3587)
 [Identity verification](https://plus.google.com/events/ci68ccjg59lsl32hk00j4fr3q50) has been removed. 
