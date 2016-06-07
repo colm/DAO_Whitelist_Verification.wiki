@@ -4,7 +4,7 @@ The [official channel](https://forum.daohub.org/c/theDAO/verification) received 
 ## [Slock.it](slock.it)
 Contract: 0xf8c35f1cf2dc4dbeaeeb2ecb298a80b506a5781d 
 
-The contract has been verified, to independently check, you can use this [script](https://github.com/colm/WhiteListVerifcation/releases/tag/1.DAOsecurity) to verify with node-js or see these instructions to verify with [the Ethereum Wallet](https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536?u=colm1). 
+The [contract](https://github.com/slockit/smart-contract/blob/master/DAOSecurity.sol) has been verified, to independently check, you can use this [script](https://github.com/colm/WhiteListVerifcation/releases/tag/1.DAOsecurity) to verify with node-js or see these instructions to verify with [the Ethereum Wallet](https://forum.daohub.org/t/slock-it-proposal-1-dao-security-redux/3536?u=colm1). 
 
 Multisig: 0xa86adee19aab415cb31363f2390ab6e5e8acd682
 
