@@ -1,5 +1,5 @@
 #Addresses to be verified 
-The [official channel](https://forum.daohub.org/c/theDAO/verification) received three requests this month, but only Slock.it's contract bytecode and identity was successfully verified by the community and is ready to be considered to be added to the whitelist.
+The [official channel](https://forum.daohub.org/c/theDAO/verification) received three requests this month, but only Slock.it's contract bytecode and identity was successfully verified by the community.
 
 ## [Slock.it](slock.it)
 Contract: 0xf8c35f1cf2dc4dbeaeeb2ecb298a80b506a5781d 
